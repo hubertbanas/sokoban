@@ -75,19 +75,20 @@
   dependencies:
     css-tree "^3.0.0"
 
-"@capacitor/android@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-8.6.2.tgz#f2869feec5de6b2e1eba9538dee4a051639eaa89"
-  integrity sha512-dWXnXmOVTtxU91n5h11MzoQ7PAMjyzU1qguw0mBJZiwSuhGvLKTG/IlsQ75H8qeE0a1acV2f573x15wYvyzuVA==
+"@capacitor/android@^9.0.0":
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-9.1.0.tgz#29c39c09366ba1d40c50e9d2a166b11dc5c50351"
+  integrity sha512-aP5oOStCT8VkeZBvKRnQ9Ovv7hRX/1HhV1Any3B/0msJ2e2IEVP2O60wLy5jExCKKHIrovh3HnNhZpOgKFbNrQ==
 
-"@capacitor/cli@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/cli/-/cli-8.6.2.tgz#09dddc51df0aa09f2cf512a4abebd8b243467730"
-  integrity sha512-3HeNPX3cEWBSljJT0sJviZCxXRoToTLAufhUcIJh+JMj1xOhLFZpuj8oFRnJ0kNYAf7DIBHQDmilIXloK9+YYg==
+"@capacitor/cli@^9.0.0":
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/cli/-/cli-9.1.0.tgz#33846abd1c2fa1bfc37c849eaf5471f3d425b568"
+  integrity sha512-LDF8k3b3TMteE8NWwZSk+smQhMOf/sVV3AprVMvZoWKyvB4251Ktv1XidkJZkG+WDq2X1QruaxFhOOHZPiHcBQ==
   dependencies:
     "@ionic/cli-framework-output" "^2.2.8"
     "@ionic/utils-subprocess" "^3.0.1"
     "@ionic/utils-terminal" "^2.3.5"
+    agent-cli-detector "^0.1.7"
     commander "^12.1.0"
     debug "^4.4.0"
     env-paths "^2.2.0"
@@ -104,17 +105,17 @@
     xcode "^4.0.0"
     xml2js "^0.6.2"
 
-"@capacitor/core@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-8.6.2.tgz#43562e44527cf395d9cc3d11d09016b3b51956a5"
-  integrity sha512-UEb9crRuqEAe2Iu2eGOEuQ8rLQxpwg7ZZIpl17UJoytEpnV1e4oXXW0K7yYS2NsCOGmJjyLeKjNlgG7tkAoX8g==
+"@capacitor/core@^9.0.0":
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-9.1.0.tgz#b952fd968c18bb3d291bd0b2dbff0d99b1f7cea7"
+  integrity sha512-vX7+XBqmgvg3y2ouMonbKV22lix8+L0kVMKzKL/Hb/UZ+iM9Nsku3UuTc/acin2G2StFMD9Q38qWkFhCfn67cw==
   dependencies:
     tslib "^2.1.0"
 
-"@capacitor/ios@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-8.6.2.tgz#4a4d874b46a994a61734141250fb42b2e5737f0f"
-  integrity sha512-YnVm0lRA1mQWK0SKd2bdJIOG+PXRRDDdndZ1+nGqeiob+QmHZmb4wWo5gVpWhoHO37pGi2qzH5w5WGvfKrs+Gg==
+"@capacitor/ios@^9.0.0":
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-9.1.0.tgz#d28a6fa66d9ef76aa58ab58870fa36330f825f74"
+  integrity sha512-FQOCG0GtZwruzYdzopJcuR9tGXsTArd9Iv6FT5gjt1HOPYLj1Xj2r9XpfWdmxL1uAefVBzADgx4UdEbqsERAZw==
 
 "@csstools/color-helpers@^6.1.2":
   version "6.1.2"
@@ -794,6 +795,11 @@ agent-base@^7.1.0, agent-base@^7.1.2:
   version "7.1.4"
   resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-7.1.4.tgz#e3cd76d4c548ee895d3c3fd8dc1f6c5b9032e7a8"
   integrity sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==
+
+agent-cli-detector@^0.1.7:
+  version "0.1.8"
+  resolved "https://registry.yarnpkg.com/agent-cli-detector/-/agent-cli-detector-0.1.8.tgz#2c66c497204a07f33901a82a8ba527988c4a8736"
+  integrity sha512-o9iM2eTePg7zrZQNoC80Dgljvz53u6MT0EPeBshRKipEl2K3825mthxQCGsYkHob7pFZ/VCwKXMJJ5qa8Z44EA==
 
 ajv@^8.18.0:
   version "8.20.0"
