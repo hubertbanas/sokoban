@@ -75,19 +75,20 @@
   dependencies:
     css-tree "^3.0.0"
 
-"@capacitor/android@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-8.6.2.tgz#f2869feec5de6b2e1eba9538dee4a051639eaa89"
-  integrity sha512-dWXnXmOVTtxU91n5h11MzoQ7PAMjyzU1qguw0mBJZiwSuhGvLKTG/IlsQ75H8qeE0a1acV2f573x15wYvyzuVA==
+"@capacitor/android@^9.0.0":
+  version "9.2.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/android/-/android-9.2.0.tgz#d1acc946f1dfce87bc70764fa8471977607367b3"
+  integrity sha512-vhBUIK8FPp2fMJdCUMoaEKw6Rc775360Jvyn8rUaY8HlB+sEdToPu1WHThWjivF4Xne7MkQigsMoQU+cZD+53w==
 
-"@capacitor/cli@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/cli/-/cli-8.6.2.tgz#09dddc51df0aa09f2cf512a4abebd8b243467730"
-  integrity sha512-3HeNPX3cEWBSljJT0sJviZCxXRoToTLAufhUcIJh+JMj1xOhLFZpuj8oFRnJ0kNYAf7DIBHQDmilIXloK9+YYg==
+"@capacitor/cli@^9.0.0":
+  version "9.2.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/cli/-/cli-9.2.0.tgz#bca97f0a5fa45e080a8045c092099793a20fd80b"
+  integrity sha512-/TOfn66hinspi23kd/7+aVCDsW2R/SJ/J4Dm+sdhLPHx7GFEYePxwf3/BWsDHmIYlKNPbbke7AaZiQDaV5uzag==
   dependencies:
     "@ionic/cli-framework-output" "^2.2.8"
     "@ionic/utils-subprocess" "^3.0.1"
     "@ionic/utils-terminal" "^2.3.5"
+    agent-cli-detector "^0.1.7"
     commander "^12.1.0"
     debug "^4.4.0"
     env-paths "^2.2.0"
@@ -99,22 +100,22 @@
     prompts "^2.4.2"
     rimraf "^6.0.1"
     semver "^7.6.3"
-    tar "^7.5.3"
+    tar "^8.0.2"
     tslib "^2.8.1"
     xcode "^4.0.0"
     xml2js "^0.6.2"
 
-"@capacitor/core@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-8.6.2.tgz#43562e44527cf395d9cc3d11d09016b3b51956a5"
-  integrity sha512-UEb9crRuqEAe2Iu2eGOEuQ8rLQxpwg7ZZIpl17UJoytEpnV1e4oXXW0K7yYS2NsCOGmJjyLeKjNlgG7tkAoX8g==
+"@capacitor/core@^9.0.0":
+  version "9.2.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/core/-/core-9.2.0.tgz#aa86509f7a9f7e1e0e953b3acc5f3db1a8180ef4"
+  integrity sha512-9vQsUqeDrHHhfZPcqbgcg2X/0QEy3rzIlt6UxL2ozgSnET3ELJBDxJedMl9bHyfeCrOnEmdYBLDyuGPgEVUiWA==
   dependencies:
     tslib "^2.1.0"
 
-"@capacitor/ios@^8.2.0":
-  version "8.6.2"
-  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-8.6.2.tgz#4a4d874b46a994a61734141250fb42b2e5737f0f"
-  integrity sha512-YnVm0lRA1mQWK0SKd2bdJIOG+PXRRDDdndZ1+nGqeiob+QmHZmb4wWo5gVpWhoHO37pGi2qzH5w5WGvfKrs+Gg==
+"@capacitor/ios@^9.0.0":
+  version "9.2.0"
+  resolved "https://registry.yarnpkg.com/@capacitor/ios/-/ios-9.2.0.tgz#e1dd85b122528f65b71272c4ac8bfa4d5e7e1bd7"
+  integrity sha512-sX3RhBCYgggdPcHUkj/hmR23u47spBHZBOCUWDVKtJiFtLMvFye4aOBqx9rraeRcobfzn35Sr98QobsHA1aHqw==
 
 "@csstools/color-helpers@^6.1.2":
   version "6.1.2"
@@ -794,6 +795,11 @@ agent-base@^7.1.0, agent-base@^7.1.2:
   version "7.1.4"
   resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-7.1.4.tgz#e3cd76d4c548ee895d3c3fd8dc1f6c5b9032e7a8"
   integrity sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==
+
+agent-cli-detector@^0.1.7:
+  version "0.1.8"
+  resolved "https://registry.yarnpkg.com/agent-cli-detector/-/agent-cli-detector-0.1.8.tgz#2c66c497204a07f33901a82a8ba527988c4a8736"
+  integrity sha512-o9iM2eTePg7zrZQNoC80Dgljvz53u6MT0EPeBshRKipEl2K3825mthxQCGsYkHob7pFZ/VCwKXMJJ5qa8Z44EA==
 
 ajv@^8.18.0:
   version "8.20.0"
@@ -2846,7 +2852,7 @@ symbol-tree@^3.2.4:
   resolved "https://registry.yarnpkg.com/symbol-tree/-/symbol-tree-3.2.4.tgz#430637d248ba77e078883951fb9aa0eed7c63fa2"
   integrity sha512-9QNk5KwDF+Bvz+PyObkmSYjI5ksVUYtjW7AU22r2NKcfLJcXp96hkDWU3+XndOsUb+AQ9QhfzfCT2O+CNWT5Tw==
 
-tar@^7.5.3, tar@^7.5.4, tar@^7.5.7:
+tar@^7.5.4, tar@^7.5.7:
   version "7.5.23"
   resolved "https://registry.yarnpkg.com/tar/-/tar-7.5.23.tgz#5ff22a2b3bb122b4c412b81cb54102a80d153e80"
   integrity sha512-lkukzdoGngZHJZXxW4S/E4Fp9ghTDlyZXrQGRNoJ/LXvDKcXUTq2sg5yQe74po7Voea6n/IN09+wE/QvJMiifA==
@@ -2856,6 +2862,11 @@ tar@^7.5.3, tar@^7.5.4, tar@^7.5.7:
     minipass "^7.1.2"
     minizlib "^3.1.0"
     yallist "^5.0.0"
+
+tar@^8.0.2:
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.7.tgz#789859bb91ca240c6630f716afe5c1d145d63444"
+  integrity sha512-3UV/00hTZUoslA2syKZQlFlQwxNwy40Qcy3YCKBV3dOCkhbseSsF3GtTRXoFAoJXFtfm7QrBM0nkfj0CQED+AQ==
 
 temp-file@^3.4.0:
   version "3.4.0"
